@@ -1,4 +1,8 @@
 As regras de negocio sao dividas em dois grupos:
 
 * Regras do Banco Bradesco
-* Regras da nossa Gerencia Admintrativa 
+* Regras da nossa Gerencia Admintrativa
+
+### Regras do Banco
+
+http://goo.gl/7Vp2ie
